@@ -1,1 +1,1 @@
-# This iS A Testing Repositery
+# This is A Testing Repositery
